@@ -24,6 +24,15 @@
     <meta property="og:image:height" content="630" />
     <meta property="og:locale" content="ja_JP" />
     <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="dads/dads-tokens.css" />
+    <link rel="stylesheet" href="dads/dads-global.css" />
+    <link rel="stylesheet" href="dads/heading.css" />
+    <link rel="stylesheet" href="dads/list.css" />
+    <link rel="stylesheet" href="dads/button.css" />
+    <link rel="stylesheet" href="dads/page.css" />
     <link rel="stylesheet" href="style.css" />
     <script type="application/ld+json">
       {
@@ -38,98 +47,132 @@
     </script>
   </head>
   <body>
-    <header class="hero">
-      <img class="hero-icon" src="images/icon.png" width="96" height="96" alt="" />
-      <p class="app-name">iPhoneアプリ・無料</p>
-      <h1>この席から、<br />どう見える？</h1>
-      <p class="hero-lead">
-        チケットに書かれた座席から、ステージやグラウンドがどう見えるかを3Dで確かめられるアプリ「セキヨミ」。当選した席の確認や、リセールで買う席の見比べに。
-      </p>
-      <a class="store-button" href="https://apps.apple.com/jp/app/id6820844999">
-        <span class="store-button-small">無料ダウンロード</span>
-        <span class="store-button-large">App Storeで入手</span>
-      </a>
-      <p class="hero-note">iOS 16以降のiPhoneに対応</p>
-    </header>
-
-    <main>
-      <div class="shots" aria-label="アプリの画面">
-        <img src="images/1-view.jpg" width="540" height="1174" alt="座席からステージを見た3Dの眺め。前の人の頭でどれだけ隠れるかも表示" loading="lazy" />
-        <img src="images/2-paste.jpg" width="540" height="1174" alt="リセールサイトの座席の表記を貼り付けると、席種・段・番を読み取る画面" loading="lazy" />
-        <img src="images/4-baseball.jpg" width="540" height="1174" alt="球場の座席からネット越しにグラウンドを見た3Dの眺め" loading="lazy" />
-        <img src="images/5-arena.jpg" width="540" height="1174" alt="アリーナの上の階からステージを見た3Dの眺め" loading="lazy" />
-        <img src="images/7-myseat.jpg" width="540" height="1174" alt="保存した席を距離や角度で並べて見比べるマイシートの画面" loading="lazy" />
+    <header class="x-header">
+      <div class="x-container x-header__inner">
+        <a class="x-header__name" href="./"><img class="x-header__icon" src="images/icon.png" alt="" />セキヨミ</a>
+        <nav aria-label="ページ">
+          <ul class="x-header__nav">
+          <li><a href="support.html">サポート</a></li>
+          <li><a href="privacy.html">プライバシーポリシー</a></li>
+          </ul>
+        </nav>
       </div>
-
-      <section>
-        <h2>使い方</h2>
-        <ol>
-          <li>会場を選ぶ</li>
-          <li>座席を入力する。チケットやリセールサイトの座席の文字を貼り付けても読み取れます</li>
-          <li>俯瞰マップで場所を確かめて、「この席から見る」を押す</li>
-        </ol>
+    </header>
+    <main>
+      <section class="x-section" data-bg="key">
+        <div class="x-container x-hero">
+          <img class="x-hero__icon" src="images/icon.png" width="96" height="96" alt="" />
+          <div class="x-stack" data-gap="24">
+            <div class="x-stack" data-gap="8">
+              <p class="x-eyebrow">iPhoneアプリ・無料</p>
+              <h1 class="x-hero__title">この席から、<br />どう見える？</h1>
+            </div>
+            <p class="x-hero__lead x-prose">チケットに書かれた座席から、ステージやグラウンドがどう見えるかを3Dで確かめられるアプリ「セキヨミ」。当選した席の確認や、リセールで買う席の見比べに。</p>
+            <div class="x-cluster">
+              <a class="dads-button x-store" data-size="lg" data-type="solid-fill" href="https://apps.apple.com/jp/app/id6820844999">
+              <span class="x-store__small">無料ダウンロード</span>
+              <span class="x-store__large">App Storeで入手</span>
+            </a>
+              <p class="x-note">iOS 16以降のiPhoneに対応</p>
+            </div>
+          </div>
+        </div>
       </section>
 
-      <section>
-        <h2>できること</h2>
-        <ul>
-          <li>座席からの眺めを3Dで表示。肉眼のほか、2・4・8倍の双眼鏡の見え方も</li>
-          <li>ステージやホームベースまでの距離と、見下ろす角度</li>
-          <li>前の観客で視界がどれだけ遮られるか（自分と周りの身長を設定できます）</li>
-          <li>野球とコンサートのステージ構成の切り替え、アリーナ席の指定</li>
-          <li>気になる席を「マイシート」に保存して、距離や角度で並べて見比べる</li>
-          <li>会場のデータはアプリに入っているので、電波の届きにくい会場の中でも使えます</li>
-        </ul>
+      <section class="x-section">
+        <div class="x-container">
+          <ul class="x-shots" aria-label="アプリの画面">
+            <li><img src="images/1-view.jpg" width="540" height="1174" alt="座席からステージを見た3Dの眺め。前の人の頭でどれだけ隠れるかも表示" loading="lazy" /></li>
+            <li><img src="images/2-paste.jpg" width="540" height="1174" alt="リセールサイトの座席の表記を貼り付けると、席種・段・番を読み取る画面" loading="lazy" /></li>
+            <li><img src="images/4-baseball.jpg" width="540" height="1174" alt="球場の座席からネット越しにグラウンドを見た3Dの眺め" loading="lazy" /></li>
+            <li><img src="images/5-arena.jpg" width="540" height="1174" alt="アリーナの上の階からステージを見た3Dの眺め" loading="lazy" /></li>
+            <li><img src="images/7-myseat.jpg" width="540" height="1174" alt="保存した席を距離や角度で並べて見比べるマイシートの画面" loading="lazy" /></li>
+          </ul>
+        </div>
       </section>
 
-      <section id="venues">
-        <h2>対応している会場（22会場）</h2>
-        <h3>球場・ドーム</h3>
-        <ul class="venue-list">
-          <li>東京ドーム</li>
-          <li>京セラドーム大阪</li>
-          <li>バンテリンドーム ナゴヤ</li>
-          <li>みずほPayPayドーム福岡</li>
-          <li>ベルーナドーム</li>
-          <li>阪神甲子園球場</li>
-          <li>横浜スタジアム</li>
-          <li>明治神宮野球場</li>
-          <li>MAZDA Zoom-Zoom スタジアム広島</li>
-          <li>エスコンフィールドHOKKAIDO</li>
-          <li>楽天モバイル 最強パーク宮城</li>
-          <li>ZOZOマリンスタジアム</li>
-        </ul>
-        <h3>アリーナ・ホール・スタジアム</h3>
-        <ul class="venue-list">
-          <li>日産スタジアム</li>
-          <li>さいたまスーパーアリーナ</li>
-          <li>Kアリーナ横浜</li>
-          <li>横浜アリーナ</li>
-          <li>ぴあアリーナMM</li>
-          <li>パシフィコ横浜 国立大ホール</li>
-          <li>日本武道館</li>
-          <li>国立代々木競技場 第一体育館</li>
-          <li>大阪城ホール</li>
-          <li>IGアリーナ</li>
-        </ul>
-        <p class="lead">会場は順に追加しています。追加してほしい会場は<a href="support.html#contact">サポート</a>からお知らせください。</p>
+      <section class="x-section" data-bg="gray">
+        <div class="x-container x-stack" data-gap="40">
+          <div class="dads-heading" data-size="28" data-chip><h2 class="dads-heading__heading">使い方</h2></div>
+          <ol class="x-features x-steps x-grid">
+            <li class="x-panel x-col-4">会場を選ぶ</li>
+            <li class="x-panel x-col-4">座席を入力する。チケットやリセールサイトの座席の文字を貼り付けても読み取れます</li>
+            <li class="x-panel x-col-4">俯瞰マップで場所を確かめて、「この席から見る」を押す</li>
+          </ol>
+        </div>
       </section>
 
-      <section class="cta">
-        <p>行く前に、自分の席からの眺めを確かめておこう。</p>
-        <a class="store-button" href="https://apps.apple.com/jp/app/id6820844999">
-          <span class="store-button-small">無料ダウンロード</span>
-          <span class="store-button-large">App Storeで入手</span>
-        </a>
+      <section class="x-section">
+        <div class="x-container x-stack" data-gap="40">
+          <div class="dads-heading" data-size="28" data-chip><h2 class="dads-heading__heading">できること</h2></div>
+          <ul class="x-features x-grid">
+            <li class="x-panel x-col-4">座席からの眺めを3Dで表示。肉眼のほか、2・4・8倍の双眼鏡の見え方も</li>
+            <li class="x-panel x-col-4">ステージやホームベースまでの距離と、見下ろす角度</li>
+            <li class="x-panel x-col-4">前の観客で視界がどれだけ遮られるか（自分と周りの身長を設定できます）</li>
+            <li class="x-panel x-col-4">野球とコンサートのステージ構成の切り替え、アリーナ席の指定</li>
+            <li class="x-panel x-col-4">気になる席を「マイシート」に保存して、距離や角度で並べて見比べる</li>
+            <li class="x-panel x-col-4">会場のデータはアプリに入っているので、電波の届きにくい会場の中でも使えます</li>
+          </ul>
+        </div>
       </section>
 
-      <ul class="links footer-links">
-        <li><a href="support.html">サポート・お問い合わせ</a></li>
-        <li><a href="privacy.html">プライバシーポリシー</a></li>
-      </ul>
+      <section class="x-section" data-bg="gray" id="venues">
+        <div class="x-container x-stack" data-gap="40">
+          <div class="dads-heading" data-size="28" data-chip><h2 class="dads-heading__heading">対応している会場（22会場）</h2></div>
+          <section class="x-stack" data-gap="16">
+            <h3 class="x-venues__title">球場・ドーム</h3>
+            <ul class="x-venues">
+              <li>東京ドーム</li>
+              <li>京セラドーム大阪</li>
+              <li>バンテリンドーム ナゴヤ</li>
+              <li>みずほPayPayドーム福岡</li>
+              <li>ベルーナドーム</li>
+              <li>阪神甲子園球場</li>
+              <li>横浜スタジアム</li>
+              <li>明治神宮野球場</li>
+              <li>MAZDA Zoom-Zoom スタジアム広島</li>
+              <li>エスコンフィールドHOKKAIDO</li>
+              <li>楽天モバイル 最強パーク宮城</li>
+              <li>ZOZOマリンスタジアム</li>
+            </ul>
+          </section>
+
+          <section class="x-stack" data-gap="16">
+            <h3 class="x-venues__title">アリーナ・ホール・スタジアム</h3>
+            <ul class="x-venues">
+              <li>日産スタジアム</li>
+              <li>さいたまスーパーアリーナ</li>
+              <li>Kアリーナ横浜</li>
+              <li>横浜アリーナ</li>
+              <li>ぴあアリーナMM</li>
+              <li>パシフィコ横浜 国立大ホール</li>
+              <li>日本武道館</li>
+              <li>国立代々木競技場 第一体育館</li>
+              <li>大阪城ホール</li>
+              <li>IGアリーナ</li>
+            </ul>
+          </section>
+
+          <p>会場は順に追加しています。追加してほしい会場は<a href="support.html#contact">サポート</a>からお知らせください。</p>
+        </div>
+      </section>
+
+      <section class="x-section">
+        <div class="x-container x-stack" data-gap="24">
+          <p class="x-cta">行く前に、自分の席からの眺めを確かめておこう。</p>
+          <div class="x-cluster">
+            <a class="dads-button x-store" data-size="lg" data-type="solid-fill" href="https://apps.apple.com/jp/app/id6820844999">
+              <span class="x-store__small">無料ダウンロード</span>
+              <span class="x-store__large">App Storeで入手</span>
+            </a>
+          </div>
+        </div>
+      </section>
     </main>
-    <footer>
-      <p>本アプリの座席の位置と見え方は、公開されている座席表などからの推定です。会場・主催者・球団とは関係ありません。</p>
+    <footer class="x-footer">
+      <div class="x-container x-stack" data-gap="8">
+        <p>本アプリの座席の位置と見え方は、公開されている座席表などからの推定です。会場・主催者・球団とは関係ありません。</p>
+      </div>
     </footer>
   </body>
 </html>
