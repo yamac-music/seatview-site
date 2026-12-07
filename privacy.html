@@ -1,108 +1,107 @@
 <!doctype html>
 <html lang="ja">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
     <title>プライバシーポリシー | セキヨミ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="dads/dads-tokens.css" />
+    <link rel="stylesheet" href="dads/dads-global.css" />
+    <link rel="stylesheet" href="dads/heading.css" />
+    <link rel="stylesheet" href="dads/list.css" />
+    <link rel="stylesheet" href="dads/page.css" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header>
-      <p class="app-name"><a href="./">セキヨミ - この席からの眺めを3Dで</a></p>
-      <h1>プライバシーポリシー</h1>
+    <header class="x-header">
+      <div class="x-container x-header__inner">
+        <a class="x-header__name" href="./"><img class="x-header__icon" src="images/icon.png" alt="" />セキヨミ - この席からの眺めを3Dで</a>
+        <nav aria-label="ページ">
+          <ul class="x-header__nav">
+          <li><a href="support.html">サポート</a></li>
+          <li><a href="privacy.html" aria-current="page">プライバシーポリシー</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
     <main>
-      <section>
-        <p>
-          このページは、iPhoneアプリ「セキヨミ - この席からの眺めを3Dで」（以下「本アプリ」）での情報の扱いを説明します。
-        </p>
-        <p>
-          <strong>本アプリは広告を表示するため、Google の広告サービス（AdMob）が端末の情報を集めます。運営者が利用者の情報を集めたり、運営者のサーバーに送ったりすることはありません。</strong>
-        </p>
-      </section>
+      <div class="x-container x-prose x-section x-stack" data-gap="40">
+        <div class="dads-heading" data-size="36" data-rule="4"><h1 class="dads-heading__heading">プライバシーポリシー</h1></div>
 
-      <section>
-        <h2>1. 端末の中に保存する情報</h2>
-        <p>次の情報は、本アプリの機能のために利用者の端末の中だけに保存します。運営者には送りません。</p>
-        <ul>
-          <li>マイシートに保存した座席（会場・座席の表記）</li>
-          <li>設定（身長、周りの観客の身長、最後に選んだ会場・イベント）</li>
-          <li>「広告を消す」を購入したかどうか</li>
-        </ul>
-        <p>本アプリを削除すると、これらの情報も端末から消えます。</p>
-      </section>
+        <section class="x-stack" data-gap="24">
+          <p>このページは、iPhoneアプリ「セキヨミ - この席からの眺めを3Dで」（以下「本アプリ」）での情報の扱いを説明します。</p>
+          <p><strong>本アプリは広告を表示するため、Google の広告サービス（AdMob）が端末の情報を集めます。運営者が利用者の情報を集めたり、運営者のサーバーに送ったりすることはありません。</strong></p>
+        </section>
 
-      <section>
-        <h2>2. 広告</h2>
-        <p>
-          本アプリは Google AdMob を使って広告を表示します。AdMob は、広告の配信・効果の測定・不正の防止のために、次の情報を集めます。
-        </p>
-        <ul>
-          <li>端末の広告識別子（IDFA）。利用者がトラッキングを許可した場合だけです</li>
-          <li>IP アドレスから推定したおおよその地域</li>
-          <li>広告の表示やタップの記録、アプリの動作に関する情報</li>
-        </ul>
-        <p>
-          集めた情報の扱いは <a href="https://policies.google.com/technologies/partner-sites">Google のポリシー</a>に従います。
-          トラッキングを許可しなくても広告は表示されますが、利用者の興味に合わせたものにはなりません。許可はiOSの「設定」→「プライバシーとセキュリティ」→「トラッキング」でいつでも変えられます。
-        </p>
-      </section>
+        <section class="x-stack" data-gap="16">
+          <div class="dads-heading" data-size="24" data-chip><h2 class="dads-heading__heading">1. 端末の中に保存する情報</h2></div>
+          <p>次の情報は、本アプリの機能のために利用者の端末の中だけに保存します。運営者には送りません。</p>
+          <ul class="dads-list" data-spacing="4">
+            <li>マイシートに保存した座席（会場・座席の表記）</li>
+            <li>設定（身長、周りの観客の身長、最後に選んだ会場・イベント）</li>
+            <li>「広告を消す」を購入したかどうか</li>
+          </ul>
+          <p>本アプリを削除すると、これらの情報も端末から消えます。</p>
+        </section>
 
-      <section>
-        <h2>3. App内課金</h2>
-        <p>
-          「広告を消す」の購入はAppleが処理します。運営者は利用者の名前や支払いの情報を受け取りません。購入したかどうかは、端末の中とAppleの購入の記録だけで確かめます。
-        </p>
-      </section>
+        <section class="x-stack" data-gap="16">
+          <div class="dads-heading" data-size="24" data-chip><h2 class="dads-heading__heading">2. 広告</h2></div>
+          <p>本アプリは Google AdMob を使って広告を表示します。AdMob は、広告の配信・効果の測定・不正の防止のために、次の情報を集めます。</p>
+          <ul class="dads-list" data-spacing="4">
+            <li>端末の広告識別子（IDFA）。利用者がトラッキングを許可した場合だけです</li>
+            <li>IP アドレスから推定したおおよその地域</li>
+            <li>広告の表示やタップの記録、アプリの動作に関する情報</li>
+          </ul>
+          <p>集めた情報の扱いは <a href="https://policies.google.com/technologies/partner-sites">Google のポリシー</a>に従います。トラッキングを許可しなくても広告は表示されますが、利用者の興味に合わせたものにはなりません。許可はiOSの「設定」→「プライバシーとセキュリティ」→「トラッキング」でいつでも変えられます。</p>
+        </section>
 
-      <section>
-        <h2>4. 外部へのリンク</h2>
-        <p>
-          双眼鏡の検索リンクは、Amazonアソシエイト・プログラムのリンクです。リンク先での情報の扱いは、Amazonの規約に従います。
-        </p>
-      </section>
+        <section class="x-stack" data-gap="16">
+          <div class="dads-heading" data-size="24" data-chip><h2 class="dads-heading__heading">3. App内課金</h2></div>
+          <p>「広告を消す」の購入はAppleが処理します。運営者は利用者の名前や支払いの情報を受け取りません。購入したかどうかは、端末の中とAppleの購入の記録だけで確かめます。</p>
+        </section>
 
-      <section>
-        <h2>5. 共有</h2>
-        <p>
-          共有ボタンを押すと、座席の表記などの文字と見え方の画像を、利用者が選んだアプリ（メッセージ、SNSなど）に渡します。渡した後の扱いは、そのアプリの方針に従います。
-        </p>
-      </section>
+        <section class="x-stack" data-gap="16">
+          <div class="dads-heading" data-size="24" data-chip><h2 class="dads-heading__heading">4. 外部へのリンク</h2></div>
+          <p>双眼鏡の検索リンクは、Amazonアソシエイト・プログラムのリンクです。リンク先での情報の扱いは、Amazonの規約に従います。</p>
+        </section>
 
-      <section>
-        <h2>6. 使っていないもの</h2>
-        <ul>
-          <li>アカウントの登録・ログイン</li>
-          <li>アクセス解析のためのツール</li>
-          <li>カメラ・位置情報（GPS）・連絡先・写真ライブラリへのアクセス</li>
-        </ul>
-        <p>
-          なお、利用者がiOSの設定で診断データの共有を許可している場合、クラッシュ時の情報などがAppleから開発者に提供されることがあります。この情報には利用者を特定できる情報は含まれません。
-        </p>
-      </section>
+        <section class="x-stack" data-gap="16">
+          <div class="dads-heading" data-size="24" data-chip><h2 class="dads-heading__heading">5. 共有</h2></div>
+          <p>共有ボタンを押すと、座席の表記などの文字と見え方の画像を、利用者が選んだアプリ（メッセージ、SNSなど）に渡します。渡した後の扱いは、そのアプリの方針に従います。</p>
+        </section>
 
-      <section>
-        <h2>7. このポリシーの変更</h2>
-        <p>
-          機能の追加などでこのポリシーを変えるときは、このページを更新します。情報を集める機能を加える場合は、事前にアプリの中でもお知らせします。
-        </p>
-      </section>
+        <section class="x-stack" data-gap="16">
+          <div class="dads-heading" data-size="24" data-chip><h2 class="dads-heading__heading">6. 使っていないもの</h2></div>
+          <ul class="dads-list" data-spacing="4">
+            <li>アカウントの登録・ログイン</li>
+            <li>アクセス解析のためのツール</li>
+            <li>カメラ・位置情報（GPS）・連絡先・写真ライブラリへのアクセス</li>
+          </ul>
+          <p>なお、利用者がiOSの設定で診断データの共有を許可している場合、クラッシュ時の情報などがAppleから開発者に提供されることがあります。この情報には利用者を特定できる情報は含まれません。</p>
+        </section>
 
-      <section>
-        <h2>8. お問い合わせ</h2>
-        <p>このポリシーについてのお問い合わせは、<a href="support.html#contact">サポートページ</a>の連絡先までお願いします。</p>
-        <dl>
-          <dt>運営者</dt>
-          <dd>YamaC</dd>
-          <dt>制定日</dt>
-          <dd>2026年10月9日</dd>
-          <dt>改定日</dt>
-          <dd>2026年11月（広告とApp内課金の追加。バージョン 1.5 の公開と同時）</dd>
-        </dl>
-      </section>
+        <section class="x-stack" data-gap="16">
+          <div class="dads-heading" data-size="24" data-chip><h2 class="dads-heading__heading">7. このポリシーの変更</h2></div>
+          <p>機能の追加などでこのポリシーを変えるときは、このページを更新します。情報を集める機能を加える場合は、事前にアプリの中でもお知らせします。</p>
+        </section>
+
+        <section class="x-stack" data-gap="16">
+          <div class="dads-heading" data-size="24" data-chip><h2 class="dads-heading__heading">8. お問い合わせ</h2></div>
+          <p>このポリシーについてのお問い合わせは、<a href="support.html#contact">サポートページ</a>の連絡先までお願いします。</p>
+          <dl class="x-facts">
+            <div><dt>運営者</dt><dd>YamaC</dd></div>
+            <div><dt>制定日</dt><dd>2026年10月9日</dd></div>
+            <div><dt>改定日</dt><dd>2026年11月（広告とApp内課金の追加。バージョン 1.5 の公開と同時）</dd></div>
+          </dl>
+        </section>
+      </div>
     </main>
-    <footer>
-      <p>本アプリの座席の位置と見え方は、公開されている座席表などからの推定です。会場・主催者・球団とは関係ありません。</p>
+    <footer class="x-footer">
+      <div class="x-container x-stack" data-gap="8">
+        <p>本アプリの座席の位置と見え方は、公開されている座席表などからの推定です。会場・主催者・球団とは関係ありません。</p>
+      </div>
     </footer>
   </body>
 </html>
