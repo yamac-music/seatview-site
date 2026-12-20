@@ -298,6 +298,17 @@ main {
   border-radius: 0.75rem;
 }
 
+.x-ad {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 0 6px;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
 .x-distance {
   color: var(--color-neutral-solid-gray-900);
   font-weight: 700;
