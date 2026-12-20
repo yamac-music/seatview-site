@@ -283,3 +283,121 @@ main {
   font-size: 1.5rem;
   line-height: 1.5;
 }
+
+/* ---------- 座席からの見え方のページ（seats/）。HTML は scripts/site-pages/ が作る ---------- */
+
+.x-crumbs {
+  font-size: 1rem;
+}
+
+.x-shot {
+  display: block;
+  width: 100%;
+  max-width: 60rem;
+  height: auto;
+  border-radius: 0.75rem;
+}
+
+.x-distance {
+  color: var(--color-neutral-solid-gray-900);
+  font-weight: 700;
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+
+.x-table {
+  max-width: 46rem;
+  overflow-x: auto;
+}
+
+.x-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.x-table th,
+.x-table td {
+  border-bottom: 1px solid var(--color-neutral-solid-gray-420);
+  padding: 0.75rem 1rem 0.75rem 0;
+  text-align: left;
+  white-space: nowrap;
+}
+
+/* 入口の地図は札を押せる大きさに保つため、狭い画面では横にスクロールさせる */
+.x-map-scroll {
+  overflow-x: auto;
+}
+
+.x-map {
+  position: relative;
+  max-width: 60rem;
+}
+
+.x-map-scroll .x-map {
+  min-width: 40rem;
+}
+
+.x-map--pin {
+  max-width: 37.5rem;
+}
+
+.x-map img,
+.x-map svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.x-map svg {
+  position: absolute;
+  inset: 0;
+}
+
+.x-map__links a {
+  text-decoration: none;
+}
+
+.x-map__links rect {
+  fill: var(--color-neutral-white);
+  stroke: var(--color-key-900);
+  stroke-width: 0.25;
+}
+
+.x-map__links text {
+  fill: var(--color-key-900);
+  font-weight: 700;
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+
+.x-map__pin path {
+  fill: var(--color-key-900);
+  stroke: var(--color-neutral-white);
+  stroke-width: 0.5;
+}
+
+.x-map__pin circle {
+  fill: var(--color-neutral-white);
+}
+
+/* 区画の一覧は距離が1行に入る幅にする */
+.x-venues--wide {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+}
+
+.x-neighbors {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  max-width: 46rem;
+  padding: 0;
+  list-style: none;
+}
+
+.x-neighbors img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 0.5rem;
+  border-radius: 0.5rem;
+}
