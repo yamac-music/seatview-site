@@ -1,0 +1,23 @@
+# セキヨミ（席からの眺めを3Dで）
+
+> ライブ・コンサートやプロ野球の座席から、ステージやグラウンドがどう見えるかを3Dで推定する iPhone アプリ「セキヨミ」の紹介サイトです。座席ごとの、ステージまでの距離・見下ろし角・双眼鏡の倍率の目安を、文章と数字で載せています。
+
+- 座席の位置と見え方は、公開されている座席表などからの推定です。実際と違うことがあります。
+- 会場・主催者・球団・出演者の公式のものではありません（個人が作っています）。
+- アプリは無料で、32会場に対応しています（5大ドーム、主なアリーナ、プロ野球12球団の本拠地すべて）。チケットの座席（階・通路・列・番号、アリーナのブロック）を入れると、その席からの眺めが出ます。
+
+## 席からの眺めのページ
+
+- [東京ドームの座席からの見え方](https://yamac-music.github.io/seatview-site/seats/tokyo-dome/): 階・塁側・通路ごとに、ステージとホームまでの距離、見下ろし角、双眼鏡の倍率の目安
+- [京セラドーム大阪の座席からの見え方](https://yamac-music.github.io/seatview-site/seats/kyocera-dome-osaka/): 下段・上段の通路ごとの距離と見え方
+- [Kアリーナ横浜の座席からの見え方](https://yamac-music.github.io/seatview-site/seats/k-arena-yokohama/): LEVEL3・5・7 の区画ごとの距離と見え方
+
+## アプリ
+
+- [セキヨミ（App Store）](https://apps.apple.com/jp/app/id6820844999): 自分の席を入れて、3D の眺めと距離を確かめられます
+- [対応している会場の一覧と使い方](https://yamac-music.github.io/seatview-site/)
+
+## そのほか
+
+- [サポート](https://yamac-music.github.io/seatview-site/support.html)
+- [プライバシーポリシー](https://yamac-music.github.io/seatview-site/privacy.html)
