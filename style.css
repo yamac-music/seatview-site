@@ -334,6 +334,28 @@ main {
   white-space: nowrap;
 }
 
+/* 列ごとの距離の表。1つの席の距離・角度・倍率を1つのマスに収め、スマホの幅で横にあふれないようにする */
+.x-table caption {
+  padding-bottom: 0.5rem;
+  text-align: left;
+}
+
+.x-table--rows th,
+.x-table--rows td {
+  padding-right: 0.75rem;
+  vertical-align: baseline;
+}
+
+.x-table--rows td:last-child,
+.x-table--rows th:last-child {
+  padding-right: 0;
+}
+
+.x-table__sub {
+  display: block;
+  font-size: 0.875rem;
+}
+
 /* 入口の地図は札を押せる大きさに保つため、狭い画面では横にスクロールさせる */
 .x-map-scroll {
   overflow-x: auto;
