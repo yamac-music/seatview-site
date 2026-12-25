@@ -3,7 +3,15 @@
   <url><loc>https://yamac-music.github.io/seatview-site/</loc></url>
   <url><loc>https://yamac-music.github.io/seatview-site/support.html</loc></url>
   <url><loc>https://yamac-music.github.io/seatview-site/privacy.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/vantelin-dome-nagoya/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/vantelin-dome-nagoya/1f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/vantelin-dome-nagoya/2f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/vantelin-dome-nagoya/3f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/vantelin-dome-nagoya/5f.html</loc></url>
   <url><loc>https://yamac-music.github.io/seatview-site/seats/tokyo-dome/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/tokyo-dome/1f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/tokyo-dome/balcony.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/tokyo-dome/2f.html</loc></url>
   <url><loc>https://yamac-music.github.io/seatview-site/seats/tokyo-dome/lower-1.html</loc></url>
   <url><loc>https://yamac-music.github.io/seatview-site/seats/tokyo-dome/lower-2.html</loc></url>
   <url><loc>https://yamac-music.github.io/seatview-site/seats/tokyo-dome/lower-3.html</loc></url>
@@ -69,6 +77,8 @@
   <url><loc>https://yamac-music.github.io/seatview-site/seats/tokyo-dome/upper-13.html</loc></url>
   <url><loc>https://yamac-music.github.io/seatview-site/seats/tokyo-dome/upper-14.html</loc></url>
   <url><loc>https://yamac-music.github.io/seatview-site/seats/kyocera-dome-osaka/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/kyocera-dome-osaka/lower.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/kyocera-dome-osaka/upper.html</loc></url>
   <url><loc>https://yamac-music.github.io/seatview-site/seats/kyocera-dome-osaka/lower-31.html</loc></url>
   <url><loc>https://yamac-music.github.io/seatview-site/seats/kyocera-dome-osaka/lower-32.html</loc></url>
   <url><loc>https://yamac-music.github.io/seatview-site/seats/kyocera-dome-osaka/lower-33.html</loc></url>
@@ -119,7 +129,63 @@
   <url><loc>https://yamac-music.github.io/seatview-site/seats/kyocera-dome-osaka/upper-61.html</loc></url>
   <url><loc>https://yamac-music.github.io/seatview-site/seats/kyocera-dome-osaka/upper-62.html</loc></url>
   <url><loc>https://yamac-music.github.io/seatview-site/seats/kyocera-dome-osaka/upper-63.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/mizuho-paypay-dome-fukuoka/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/mizuho-paypay-dome-fukuoka/stand.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/hanshin-koshien-stadium/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/hanshin-koshien-stadium/toshiba-premium.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/hanshin-koshien-stadium/green.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/hanshin-koshien-stadium/smbc-1b.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/hanshin-koshien-stadium/smbc-3b.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/hanshin-koshien-stadium/ivy.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/hanshin-koshien-stadium/breeze.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/hanshin-koshien-stadium/alps-1b.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/hanshin-koshien-stadium/alps-3b.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/hanshin-koshien-stadium/right-outfield.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/hanshin-koshien-stadium/left-outfield.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/yokohama-stadium/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/yokohama-stadium/infield.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/yokohama-stadium/right-wing.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/yokohama-stadium/left-wing.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/yokohama-stadium/right-outfield.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/yokohama-stadium/left-outfield.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/meiji-jingu-stadium/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/meiji-jingu-stadium/backnet.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/meiji-jingu-stadium/infield-1b.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/meiji-jingu-stadium/infield-3b.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/meiji-jingu-stadium/right-outfield.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/meiji-jingu-stadium/left-outfield.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/mazda-stadium-hiroshima/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/mazda-stadium-hiroshima/1f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/mazda-stadium-hiroshima/2f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/mazda-stadium-hiroshima/right-outfield.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/escon-field-hokkaido/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/escon-field-hokkaido/1f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/escon-field-hokkaido/2f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/escon-field-hokkaido/3f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/rakuten-mobile-park-miyagi/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/rakuten-mobile-park-miyagi/backnet.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/rakuten-mobile-park-miyagi/prestige.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/rakuten-mobile-park-miyagi/infield-1b.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/rakuten-mobile-park-miyagi/infield-3b.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/rakuten-mobile-park-miyagi/table-3b.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/rakuten-mobile-park-miyagi/field-1b.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/rakuten-mobile-park-miyagi/field-3b.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/rakuten-mobile-park-miyagi/field-3b-upper.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/rakuten-mobile-park-miyagi/sky-stand.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/rakuten-mobile-park-miyagi/right-outfield.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/rakuten-mobile-park-miyagi/left-outfield.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/zozo-marine-stadium/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/zozo-marine-stadium/infield-lower.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/zozo-marine-stadium/infield-upper.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/belluna-dome/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/belluna-dome/backnet.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/belluna-dome/lower.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/belluna-dome/upper.html</loc></url>
   <url><loc>https://yamac-music.github.io/seatview-site/seats/k-arena-yokohama/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/k-arena-yokohama/level1.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/k-arena-yokohama/level3.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/k-arena-yokohama/level5.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/k-arena-yokohama/level7.html</loc></url>
   <url><loc>https://yamac-music.github.io/seatview-site/seats/k-arena-yokohama/level1-far-left.html</loc></url>
   <url><loc>https://yamac-music.github.io/seatview-site/seats/k-arena-yokohama/level1-left.html</loc></url>
   <url><loc>https://yamac-music.github.io/seatview-site/seats/k-arena-yokohama/level1-mid-left.html</loc></url>
@@ -148,4 +214,68 @@
   <url><loc>https://yamac-music.github.io/seatview-site/seats/k-arena-yokohama/level7-mid-right.html</loc></url>
   <url><loc>https://yamac-music.github.io/seatview-site/seats/k-arena-yokohama/level7-right.html</loc></url>
   <url><loc>https://yamac-music.github.io/seatview-site/seats/k-arena-yokohama/level7-far-right.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/pacifico-yokohama-national-hall/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/pacifico-yokohama-national-hall/1f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/pacifico-yokohama-national-hall/2f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/pacifico-yokohama-national-hall/3f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/nippon-budokan/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/nippon-budokan/1f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/nippon-budokan/2f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/saitama-super-arena/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/saitama-super-arena/level200.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/saitama-super-arena/level300.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/saitama-super-arena/level400.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/saitama-super-arena/level500.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/pia-arena-mm/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/pia-arena-mm/2f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/pia-arena-mm/3f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/pia-arena-mm/4f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/ig-arena/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/ig-arena/1f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/ig-arena/2f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/ig-arena/4f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/yokohama-arena/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/yokohama-arena/arena.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/yokohama-arena/stand.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/osaka-jo-hall/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/osaka-jo-hall/stand.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/yoyogi-national-gymnasium-1/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/yoyogi-national-gymnasium-1/1f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/yoyogi-national-gymnasium-1/2f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/nissan-stadium/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/nissan-stadium/1f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/nissan-stadium/2f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/tokyo-garden-theater/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/tokyo-garden-theater/balcony1.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/tokyo-garden-theater/balcony2.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/tokyo-garden-theater/balcony3.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/japan-national-stadium/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/japan-national-stadium/tier1.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/japan-national-stadium/tier2.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/japan-national-stadium/tier3.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/premist-dome-sapporo/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/premist-dome-sapporo/1f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/premist-dome-sapporo/2f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/kurokokun-hall/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/kurokokun-hall/2f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/kurokokun-hall/3f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/kurokokun-hall/4f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/aichi-sky-expo/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/tokyo-international-forum-hall-a/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/tokyo-international-forum-hall-a/1f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/tokyo-international-forum-hall-a/2f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/ariake-arena/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/ariake-arena/2f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/ariake-arena/3f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/ariake-arena/4f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/marine-messe-fukuoka-a/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/marine-messe-fukuoka-a/1f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/marine-messe-fukuoka-a/2f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/glion-arena-kobe/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/glion-arena-kobe/2f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/glion-arena-kobe/5f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/lala-arena-tokyo-bay/</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/lala-arena-tokyo-bay/2f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/lala-arena-tokyo-bay/3f.html</loc></url>
+  <url><loc>https://yamac-music.github.io/seatview-site/seats/lala-arena-tokyo-bay/4f.html</loc></url>
 </urlset>
