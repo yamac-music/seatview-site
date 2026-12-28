@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sekiyomi.yamac-tech.com/sitemap.xml
