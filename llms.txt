@@ -4,24 +4,24 @@
 
 - 座席の位置と見え方は、公開されている座席表などからの推定です。実際と違うことがあります。
 - 会場・主催者・球団・出演者の公式のものではありません（個人が作っています）。
-- アプリは無料で、32会場に対応しています（5大ドーム、主なアリーナ、プロ野球12球団の本拠地すべて）。チケットの座席（階・通路・列・番号、アリーナのブロック）を入れると、その席からの眺めが出ます。
+- アプリは無料で、33会場に対応しています（5大ドーム、主なアリーナ、プロ野球12球団の本拠地すべて）。チケットの座席（階・通路・列・番号、アリーナのブロック）を入れると、その席からの眺めが出ます。
 
 ## 席からの眺めのページ
 
 - [バンテリンドーム ナゴヤの座席からの見え方](https://sekiyomi.yamac-tech.com/seats/vantelin-dome-nagoya/)
-  - [バンテリンドーム ナゴヤ 1階席](https://sekiyomi.yamac-tech.com/seats/vantelin-dome-nagoya/1f.html): ステージまで約76〜121m、ホームまで約18〜94m
+  - [バンテリンドーム ナゴヤ 1階席](https://sekiyomi.yamac-tech.com/seats/vantelin-dome-nagoya/1f.html): ステージまで約76〜121m、ホームまで約17〜94m
   - [バンテリンドーム ナゴヤ 2階席](https://sekiyomi.yamac-tech.com/seats/vantelin-dome-nagoya/2f.html): ステージまで約53〜130m、ホームまで約25〜128m
   - [バンテリンドーム ナゴヤ 3階席](https://sekiyomi.yamac-tech.com/seats/vantelin-dome-nagoya/3f.html): ステージまで約60〜144m、ホームまで約36〜142m
   - [バンテリンドーム ナゴヤ 5階席](https://sekiyomi.yamac-tech.com/seats/vantelin-dome-nagoya/5f.html): ステージまで約62〜145m、ホームまで約41〜137m
 - [東京ドームの座席からの見え方](https://sekiyomi.yamac-tech.com/seats/tokyo-dome/)
-  - [東京ドーム 1階席](https://sekiyomi.yamac-tech.com/seats/tokyo-dome/1f.html): ステージまで約70〜148m、ホームまで約14〜119m
-  - [東京ドーム バルコニー席](https://sekiyomi.yamac-tech.com/seats/tokyo-dome/balcony.html): ステージまで約87〜145m、ホームまで約46〜114m
-  - [東京ドーム 2階席](https://sekiyomi.yamac-tech.com/seats/tokyo-dome/2f.html): ステージまで約62〜165m、ホームまで約43〜124m
+  - [東京ドーム 1階席](https://sekiyomi.yamac-tech.com/seats/tokyo-dome/1f.html): ステージまで約70〜151m、ホームまで約17〜121m
+  - [東京ドーム バルコニー席](https://sekiyomi.yamac-tech.com/seats/tokyo-dome/balcony.html): ステージまで約89〜148m、ホームまで約48〜117m
+  - [東京ドーム 2階席](https://sekiyomi.yamac-tech.com/seats/tokyo-dome/2f.html): ステージまで約64〜168m、ホームまで約46〜121m
 - [京セラドーム大阪の座席からの見え方](https://sekiyomi.yamac-tech.com/seats/kyocera-dome-osaka/)
   - [京セラドーム大阪 下段](https://sekiyomi.yamac-tech.com/seats/kyocera-dome-osaka/lower.html): ステージまで約57〜138m、ホームまで約21〜135m
   - [京セラドーム大阪 上段](https://sekiyomi.yamac-tech.com/seats/kyocera-dome-osaka/upper.html): ステージまで約59〜142m、ホームまで約39〜139m
 - [みずほPayPayドーム福岡の座席からの見え方](https://sekiyomi.yamac-tech.com/seats/mizuho-paypay-dome-fukuoka/)
-  - [みずほPayPayドーム福岡 スタンド席](https://sekiyomi.yamac-tech.com/seats/mizuho-paypay-dome-fukuoka/stand.html): ステージまで約50〜156m、ホームまで約14〜153m
+  - [みずほPayPayドーム福岡 スタンド席](https://sekiyomi.yamac-tech.com/seats/mizuho-paypay-dome-fukuoka/stand.html): ステージまで約53〜156m、ホームまで約21〜153m
 - [阪神甲子園球場の座席からの見え方](https://sekiyomi.yamac-tech.com/seats/hanshin-koshien-stadium/)
   - [阪神甲子園球場 TOSHIBAプレミアムシート](https://sekiyomi.yamac-tech.com/seats/hanshin-koshien-stadium/toshiba-premium.html): ステージまで約109〜121m、ホームまで約20〜34m
   - [阪神甲子園球場 グリーンシート](https://sekiyomi.yamac-tech.com/seats/hanshin-koshien-stadium/green.html): ステージまで約121〜157m、ホームまで約28〜75m
@@ -66,12 +66,13 @@
   - [楽天モバイル 最強パーク宮城 ライト外野席（D）](https://sekiyomi.yamac-tech.com/seats/rakuten-mobile-park-miyagi/right-outfield.html): ステージまで約60〜107m、ホームまで約110〜161m
   - [楽天モバイル 最強パーク宮城 レフト外野席（E）](https://sekiyomi.yamac-tech.com/seats/rakuten-mobile-park-miyagi/left-outfield.html): ステージまで約59〜104m、ホームまで約111〜160m
 - [ZOZOマリンスタジアムの座席からの見え方](https://sekiyomi.yamac-tech.com/seats/zozo-marine-stadium/)
-  - [ZOZOマリンスタジアム 内野下段](https://sekiyomi.yamac-tech.com/seats/zozo-marine-stadium/infield-lower.html): ステージまで約73〜131m、ホームまで約19〜110m
-  - [ZOZOマリンスタジアム 内野上段](https://sekiyomi.yamac-tech.com/seats/zozo-marine-stadium/infield-upper.html): ステージまで約65〜153m、ホームまで約39〜145m
+  - [ZOZOマリンスタジアム 内野下段](https://sekiyomi.yamac-tech.com/seats/zozo-marine-stadium/infield-lower.html): ステージまで約78〜130m、ホームまで約18〜97m
+  - [ZOZOマリンスタジアム 内野上段](https://sekiyomi.yamac-tech.com/seats/zozo-marine-stadium/infield-upper.html): ステージまで約89〜151m、ホームまで約38〜109m
+  - [ZOZOマリンスタジアム 外野](https://sekiyomi.yamac-tech.com/seats/zozo-marine-stadium/outfield.html): ステージまで約54〜91m、ホームまで約99〜136m
 - [ベルーナドームの座席からの見え方](https://sekiyomi.yamac-tech.com/seats/belluna-dome/)
-  - [ベルーナドーム ネット裏](https://sekiyomi.yamac-tech.com/seats/belluna-dome/backnet.html): ステージまで約114〜136m、ホームまで約19〜47m
-  - [ベルーナドーム 1塁側と3塁側の下段](https://sekiyomi.yamac-tech.com/seats/belluna-dome/lower.html): ステージまで約57〜134m、ホームまで約38〜136m
-  - [ベルーナドーム 1塁側と3塁側の上段](https://sekiyomi.yamac-tech.com/seats/belluna-dome/upper.html): ステージまで約88〜158m、ホームまで約56〜132m
+  - [ベルーナドーム ネット裏](https://sekiyomi.yamac-tech.com/seats/belluna-dome/backnet.html): ステージまで約118〜166m、ホームまで約29〜78m
+  - [ベルーナドーム 1塁側と3塁側の下段](https://sekiyomi.yamac-tech.com/seats/belluna-dome/lower.html): ステージまで約56〜129m、ホームまで約34〜135m
+  - [ベルーナドーム 1塁側と3塁側の上段](https://sekiyomi.yamac-tech.com/seats/belluna-dome/upper.html): ステージまで約70〜155m、ホームまで約57〜136m
 - [Kアリーナ横浜の座席からの見え方](https://sekiyomi.yamac-tech.com/seats/k-arena-yokohama/)
   - [Kアリーナ横浜 LEVEL1](https://sekiyomi.yamac-tech.com/seats/k-arena-yokohama/level1.html): ステージまで約10〜48m
   - [Kアリーナ横浜 LEVEL3](https://sekiyomi.yamac-tech.com/seats/k-arena-yokohama/level3.html): ステージまで約47〜79m
@@ -107,7 +108,7 @@
   - [国立代々木競技場 第一体育館 2階席](https://sekiyomi.yamac-tech.com/seats/yoyogi-national-gymnasium-1/2f.html): ステージまで約31〜88m
 - [日産スタジアムの座席からの見え方](https://sekiyomi.yamac-tech.com/seats/nissan-stadium/)
   - [日産スタジアム 1階席](https://sekiyomi.yamac-tech.com/seats/nissan-stadium/1f.html): ステージまで約63〜228m、ピッチ中央まで約70〜147m
-  - [日産スタジアム 2階席](https://sekiyomi.yamac-tech.com/seats/nissan-stadium/2f.html): ステージまで約85〜246m、ピッチ中央まで約88〜167m
+  - [日産スタジアム 2階席](https://sekiyomi.yamac-tech.com/seats/nissan-stadium/2f.html): ステージまで約84〜246m、ピッチ中央まで約88〜166m
 - [東京ガーデンシアターの座席からの見え方](https://sekiyomi.yamac-tech.com/seats/tokyo-garden-theater/)
   - [東京ガーデンシアター バルコニー1](https://sekiyomi.yamac-tech.com/seats/tokyo-garden-theater/balcony1.html): ステージまで約23〜47m
   - [東京ガーデンシアター バルコニー2](https://sekiyomi.yamac-tech.com/seats/tokyo-garden-theater/balcony2.html): ステージまで約29〜54m
@@ -141,6 +142,8 @@
   - [LaLa arena TOKYO-BAY 2階席](https://sekiyomi.yamac-tech.com/seats/lala-arena-tokyo-bay/2f.html): ステージまで約23〜64m、コート中央まで約24〜52m
   - [LaLa arena TOKYO-BAY 3階席](https://sekiyomi.yamac-tech.com/seats/lala-arena-tokyo-bay/3f.html): ステージまで約38〜53m、コート中央まで約34〜43m
   - [LaLa arena TOKYO-BAY 4階席](https://sekiyomi.yamac-tech.com/seats/lala-arena-tokyo-bay/4f.html): ステージまで約38〜78m、コート中央まで約39〜66m
+- [広島グリーンアリーナの座席からの見え方](https://sekiyomi.yamac-tech.com/seats/hiroshima-green-arena/)
+  - [広島グリーンアリーナ スタンド席](https://sekiyomi.yamac-tech.com/seats/hiroshima-green-arena/stand.html): ステージまで約24〜68m、コート中央まで約24〜52m
 
 ## アプリ
 

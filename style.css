@@ -418,6 +418,31 @@ main {
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
 }
 
+/* 通路の番号の一覧。番号は指で押せる大きさにそろえる */
+.x-aisles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: 1.5rem 2rem;
+}
+
+.x-aisles ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(2.75rem, 1fr));
+  gap: 0.5rem;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.x-aisles a {
+  display: grid;
+  place-items: center;
+  height: 2.75rem;
+  border: 1px solid var(--color-neutral-solid-gray-420);
+  border-radius: 0.5rem;
+  text-decoration: none;
+}
+
 .x-neighbors {
   display: grid;
   grid-template-columns: 1fr 1fr;
